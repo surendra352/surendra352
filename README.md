@@ -10,5 +10,4 @@ Software Engineer | Full-stack Developer | Building things with MySQL, Python & 
 - LinkedIn: https://www.linkedin.com/in/surendra-bhamu-210539426
 - Instagram: https://www.instagram.com/surendra.code
 - portfolio:
-
 https://surendra-bhamu.surendrabhamu5203.workers.dev/
