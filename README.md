@@ -55,7 +55,7 @@ My work includes a multi-user AI assistant, a Python voice assistant, a responsi
   <img src="./assets/projects/skai.svg" alt="S.K.A.I. — multi-user personal AI assistant with model routing, authentication, live search, admin tools, and image generation." width="100%" />
 </a>
 
-[Open live app](https://my-ai-cdba.onrender.com/) · [Portfolio details](https://surendra-bhamu.vercel.app/#project)
+[Open live app](https://my-ai-cdba.onrender.com/) · [Project details](https://surendra-bhamu.vercel.app/#project)
 
 <br />
 
