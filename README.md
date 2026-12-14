@@ -55,22 +55,18 @@ My work includes a multi-user AI assistant, a Python voice assistant, a responsi
 <tr>
 <td width="50%" valign="top">
 
-### [S.K.A.I. — Personal AI Assistant](https://my-ai-cdba.onrender.com/)
+<a href="https://my-ai-cdba.onrender.com/">
+  <img src="./assets/projects/skai.svg" alt="S.K.A.I. — multi-user personal AI assistant with model routing, authentication, live search, admin tools, and image generation." width="100%" />
+</a>
 
-A multi-user assistant combining several AI models with authentication, intelligent request routing, real-time web search, an admin panel, and image generation. Deployed as a progressive web app.
-
-**Built with:** Node.js · Express · Python · LLM APIs · Perplexity API
-
-[Open the live app](https://my-ai-cdba.onrender.com/) · [See portfolio details](https://surendra-bhamu.vercel.app/#project)
+[Open live app](https://my-ai-cdba.onrender.com/) · [Portfolio details](https://surendra-bhamu.vercel.app/#project)
 
 </td>
 <td width="50%" valign="top">
 
-### [Jarvis — Voice Assistant](https://github.com/surendra352/jarvis)
-
-A Python voice assistant with wake-word listening, voice commands, news updates, text-to-speech, and Gemini-powered answers.
-
-**Built with:** Python · Speech Recognition · Gemini · NewsAPI · gTTS
+<a href="https://github.com/surendra352/jarvis">
+  <img src="./assets/projects/jarvis.svg" alt="Jarvis — Python voice assistant with wake-word listening, voice commands, news, speech output, and Gemini responses." width="100%" />
+</a>
 
 [View repository](https://github.com/surendra352/jarvis)
 
@@ -79,22 +75,18 @@ A Python voice assistant with wake-word listening, voice commands, news updates,
 <tr>
 <td width="50%" valign="top">
 
-### [Netflix Clone](https://github.com/surendra352/Netflix-Clone)
-
-A Netflix-inspired interface built to practice responsive layouts and recreate a familiar streaming experience.
-
-**Focus:** Responsive interface · Data-driven layouts
+<a href="https://github.com/surendra352/Netflix-Clone">
+  <img src="./assets/projects/netflix.svg" alt="Netflix Clone — responsive, data-driven streaming interface built as a front-end practice project." width="100%" />
+</a>
 
 [View repository](https://github.com/surendra352/Netflix-Clone)
 
 </td>
 <td width="50%" valign="top">
 
-### [Rainbow Hotel & Restaurant](https://rainbowhotel.online/)
-
-A freelance website project covering hotel and room information, booking-related features, deployment, SEO improvements, and post-launch updates.
-
-**Work:** Design · Development · Deployment · Maintenance
+<a href="https://rainbowhotel.online/">
+  <img src="./assets/projects/rainbow-hotel.svg" alt="Rainbow Hotel and Restaurant — freelance client website for hotel information, booking-related features, deployment, SEO, and maintenance." width="100%" />
+</a>
 
 [Visit live website](https://rainbowhotel.online/)
 
