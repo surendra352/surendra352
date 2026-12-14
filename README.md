@@ -102,15 +102,6 @@ A terminal game where you play Snake, Water, or Gun against a computer choice.
 
 </div>
 
-## Connect
-
-Interested in software development, web technologies, and AI? Find me here:
-
-- **GitHub:** [surendra352](https://github.com/surendra352)
-- **LinkedIn:** [Surendra Bhamu](https://www.linkedin.com/in/surendra-bhamu-210539426)
-- **Portfolio:** [Visit my portfolio](https://surendra-bhamu.vercel.app/)
-- **Instagram:** [@surendra.code](https://www.instagram.com/surendra.code)
-
 <div align="center">
 
 <sub>Learning continuously · Building thoughtfully</sub>
