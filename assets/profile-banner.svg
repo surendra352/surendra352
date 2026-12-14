@@ -9,10 +9,8 @@
 <rect x="850" width="650" height="420" fill="url(#dots)" opacity=".5"/>
 <path d="m850 420 220-220 110 110 230-230" stroke="url(#stroke)" stroke-width="1.5"/><path d="m1110 420 175-175 70 70 145-145" stroke="url(#stroke)" stroke-width="1.5" opacity=".6"/>
 <circle cx="1180" cy="310" r="4" fill="#67E8F9"/><circle cx="1410" cy="80" r="4" fill="#38BDF8"/>
-<rect x="76" y="65" width="4" height="290" rx="2" fill="#22D3EE"/>
-<text x="112" y="134" fill="#67E8F9" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="4">DEVELOPER PORTFOLIO</text>
-<text x="108" y="220" fill="#F8FAFC" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="1">SURENDRA BHAMU</text>
-<text x="112" y="271" fill="#CBD5E1" font-family="Segoe UI,Arial,sans-serif" font-size="24">Aspiring Software Developer</text>
-<text x="112" y="326" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="1.5">BCA STUDENT  /  SOFTWARE  /  WEB  /  AI</text>
-<path d="M112 354h92" stroke="#22D3EE" stroke-width="2" stroke-linecap="round"/>
+<rect x="76" y="86" width="4" height="248" rx="2" fill="#22D3EE"/>
+<text x="112" y="205" fill="#F8FAFC" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="1">SURENDRA BHAMU</text>
+<text x="116" y="263" fill="#67E8F9" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="500" letter-spacing="1.5">SOFTWARE ENGINEER</text>
+<path d="M116 298h92" stroke="#22D3EE" stroke-width="2" stroke-linecap="round"/>
 </svg>
