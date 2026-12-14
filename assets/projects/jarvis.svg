@@ -6,7 +6,7 @@
 <text x="60" y="111" fill="#F8FAFC" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700">JARVIS</text>
 <text x="62" y="151" fill="#CBD5E1" font-family="Segoe UI,Arial,sans-serif" font-size="17">Wake-word listening, voice commands, news and</text>
 <text x="62" y="178" fill="#CBD5E1" font-family="Segoe UI,Arial,sans-serif" font-size="17">speech output, with Gemini-powered responses.</text>
-<rect x="60" y="211" width="auto" height="31" rx="15" fill="#142438" stroke="#26364A"/>
+<rect x="60" y="211" width="420" height="31" rx="15" fill="#142438" stroke="#26364A"/>
 <text x="75" y="232" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing=".6">PYTHON  ·  SPEECH RECOGNITION  ·  GEMINI</text>
 <text x="62" y="274" fill="#64748B" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1">SELECTED WORK</text>
 </svg>
