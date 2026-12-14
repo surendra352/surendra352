@@ -33,55 +33,69 @@
 
 ## About
 
-I’m Surendra Bhamu, a software engineer and BCA student focused on full-stack development. I build responsive web applications, backend APIs, and AI assistant projects, and enjoy taking an idea through implementation, deployment, and ongoing improvements.
+<img src="./assets/section-sweep.svg" alt="" width="100%" />
 
-My work includes a multi-user AI assistant, a Python voice assistant, a responsive streaming-style interface, and a freelance website for a hotel and restaurant. Alongside project work, I continue to strengthen my fundamentals in data structures, algorithms, databases, operating systems, and computer networks.
+### I’m Surendra Bhamu, a software engineer and BCA student focused on full-stack development.
+
+I build responsive web applications, backend APIs, and AI assistant projects. I enjoy taking an idea from feature planning through implementation, deployment, and ongoing improvements.
+
+My background includes data structures and algorithms, databases, operating systems, and computer networks. I keep strengthening these fundamentals as I build and refine real projects.
 
 ## Technologies
 
+<img src="./assets/section-sweep.svg" alt="" width="100%" />
+
 *These are technologies I work with or am continuing to learn.*
 
-| Focus | Technologies |
-| --- | --- |
-| **Programming** | `C` &nbsp; `Python` &nbsp; `JavaScript` |
-| **Frontend** | `HTML` &nbsp; `CSS` &nbsp; `React` &nbsp; `React Native` &nbsp; `Tailwind CSS` |
-| **Backend** | `Node.js` &nbsp; `Express.js` &nbsp; `Django` &nbsp; `Flask` |
-| **Databases** | `MySQL` &nbsp; `MongoDB` |
-| **Tools** | `Git` &nbsp; `GitHub` &nbsp; `VS Code` &nbsp; `Linux` |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Selected work
+### Programming
 
-<a href="https://my-ai-cdba.onrender.com/">
-  <img src="./assets/projects/skai.svg" alt="S.K.A.I. — multi-user personal AI assistant with model routing, authentication, live search, admin tools, and image generation." width="100%" />
-</a>
+<kbd>C</kbd> &nbsp; <kbd>Python</kbd> &nbsp; <kbd>JavaScript</kbd>
 
-[Open live app](https://my-ai-cdba.onrender.com/) · [Project details](https://surendra-bhamu.vercel.app/#project)
+</td>
+<td width="50%" valign="top">
 
-<br />
+### Frontend
 
-<a href="https://github.com/surendra352/jarvis">
-  <img src="./assets/projects/jarvis.svg" alt="Jarvis — Python voice assistant with wake-word listening, voice commands, news, speech output, and Gemini responses." width="100%" />
-</a>
+<kbd>HTML</kbd> &nbsp; <kbd>CSS</kbd> &nbsp; <kbd>React</kbd><br />
+<kbd>React Native</kbd> &nbsp; <kbd>Tailwind CSS</kbd>
 
-[View repository](https://github.com/surendra352/jarvis)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br />
+### Backend
 
-<a href="https://github.com/surendra352/Netflix-Clone">
-  <img src="./assets/projects/netflix.svg" alt="Netflix Clone — responsive, data-driven streaming interface built as a front-end practice project." width="100%" />
-</a>
+<kbd>Node.js</kbd> &nbsp; <kbd>Express.js</kbd><br />
+<kbd>Django</kbd> &nbsp; <kbd>Flask</kbd>
 
-[View repository](https://github.com/surendra352/Netflix-Clone)
+</td>
+<td width="50%" valign="top">
 
-<br />
+### Databases
 
-<a href="https://rainbowhotel.online/">
-  <img src="./assets/projects/rainbow-hotel.svg" alt="Rainbow Hotel and Restaurant — freelance client website for hotel information, booking-related features, deployment, SEO, and maintenance." width="100%" />
-</a>
+<kbd>MySQL</kbd> &nbsp; <kbd>MongoDB</kbd>
 
-[Visit live website](https://rainbowhotel.online/)
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### Tools
+
+<kbd>Git</kbd> &nbsp; <kbd>GitHub</kbd> &nbsp; <kbd>VS Code</kbd> &nbsp; <kbd>Linux</kbd>
+
+</td>
+</tr>
+</table>
 
 ## GitHub activity
+
+<img src="./assets/section-sweep.svg" alt="" width="100%" />
 
 <div align="center">
 
