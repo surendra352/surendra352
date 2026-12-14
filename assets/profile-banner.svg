@@ -1,11 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="420" viewBox="0 0 1500 420" fill="none">
-<rect width="1500" height="420" rx="22" fill="#111518"/>
-<rect x="0.75" y="0.75" width="1498.5" height="418.5" rx="21.25" stroke="#30383B" stroke-width="1.5"/>
-<path d="M82 80V340" stroke="#54C7C0" stroke-width="3"/>
-<text x="120" y="197" fill="#F2F1EC" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" letter-spacing="1.2">SURENDRA</text>
-<text x="120" y="278" fill="#F2F1EC" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" letter-spacing="1.2">BHAMU</text>
-<path d="M122 314C165 311 207 316 252 313" stroke="#54C7C0" stroke-width="3" stroke-linecap="round"/>
-<text x="122" y="360" fill="#B9C1C2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="500" letter-spacing="4">SOFTWARE ENGINEER</text>
-<path d="M1242 92V328" stroke="#30383B" stroke-width="1"/>
-<text x="1280" y="278" fill="#20282B" font-family="Georgia, 'Times New Roman', serif" font-size="168" font-weight="700" letter-spacing="-12">SB</text>
+<rect width="1500" height="420" rx="22" fill="#0D1117"/>
+<rect x="0.75" y="0.75" width="1498.5" height="418.5" rx="21.25" stroke="#30363D" stroke-width="1.5"/>
+<path d="M48 54V366" stroke="#27C6C2" stroke-width="4" stroke-linecap="round"/>
+<path d="M72 54H744" stroke="#252D35" stroke-width="1"/>
+<text x="88" y="183" fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="700" letter-spacing="1.5">SURENDRA</text>
+<text x="88" y="260" fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="700" letter-spacing="1.5">BHAMU</text>
+<circle cx="101" cy="316" r="5" fill="#27C6C2"/>
+<text x="120" y="324" fill="#B7C2CC" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="500" letter-spacing="3">SOFTWARE ENGINEER</text>
+<rect x="790" y="53" width="650" height="314" rx="14" fill="#111820" stroke="#303B45" stroke-width="1.5"/>
+<path d="M791 105H1439" stroke="#303B45" stroke-width="1"/>
+<circle cx="821" cy="80" r="6" fill="#F07178"/>
+<circle cx="843" cy="80" r="6" fill="#E5B567"/>
+<circle cx="865" cy="80" r="6" fill="#69C095"/>
+<path d="M898 73L906 80L898 87" stroke="#8B98A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M911 87H930" stroke="#8B98A5" stroke-width="2" stroke-linecap="round"/>
+<text x="827" y="154" fill="#687581" font-family="Consolas, 'Courier New', monospace" font-size="20">1</text>
+<text x="870" y="154" fill="#C792EA" font-family="Consolas, 'Courier New', monospace" font-size="22">const</text>
+<text x="931" y="154" fill="#F0F6FC" font-family="Consolas, 'Courier New', monospace" font-size="22">profile</text>
+<text x="1014" y="154" fill="#8B98A5" font-family="Consolas, 'Courier New', monospace" font-size="22">=</text>
+<text x="1037" y="154" fill="#89DDFF" font-family="Consolas, 'Courier New', monospace" font-size="22">{</text>
+<text x="827" y="207" fill="#687581" font-family="Consolas, 'Courier New', monospace" font-size="20">2</text>
+<text x="894" y="207" fill="#82AAFF" font-family="Consolas, 'Courier New', monospace" font-size="22">name</text>
+<text x="951" y="207" fill="#8B98A5" font-family="Consolas, 'Courier New', monospace" font-size="22">:</text>
+<text x="977" y="207" fill="#C3E88D" font-family="Consolas, 'Courier New', monospace" font-size="22">"Surendra Bhamu"</text>
+<text x="827" y="260" fill="#687581" font-family="Consolas, 'Courier New', monospace" font-size="20">3</text>
+<text x="894" y="260" fill="#82AAFF" font-family="Consolas, 'Courier New', monospace" font-size="22">role</text>
+<text x="941" y="260" fill="#8B98A5" font-family="Consolas, 'Courier New', monospace" font-size="22">:</text>
+<text x="967" y="260" fill="#C3E88D" font-family="Consolas, 'Courier New', monospace" font-size="22">"Software Engineer"</text>
+<text x="827" y="313" fill="#687581" font-family="Consolas, 'Courier New', monospace" font-size="20">4</text>
+<text x="870" y="313" fill="#89DDFF" font-family="Consolas, 'Courier New', monospace" font-size="22">};</text>
+<rect x="906" y="295" width="2" height="24" fill="#27C6C2" opacity=".9"/>
 </svg>
