@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="8" viewBox="0 0 1200 8" fill="none">
+<defs><linearGradient id="beam" x1="0" y1="0" x2="280" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#22D3EE" stop-opacity="0"/><stop offset=".5" stop-color="#67E8F9"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient></defs>
+<rect x="0" y="3" width="1200" height="1" rx=".5" fill="#1E293B"/>
+<rect x="-280" y="2" width="280" height="3" rx="1.5" fill="url(#beam)"><animate attributeName="x" from="-280" to="1200" dur="6s" repeatCount="indefinite"/></rect>
+</svg>
