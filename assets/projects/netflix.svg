@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" fill="none">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="760" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#101E30"/></linearGradient><radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(540 0 0 280 260 20)" gradientUnits="userSpaceOnUse"><stop stop-color="netflix.svg" stop-opacity=".10"/><stop offset="1" stop-color="netflix.svg" stop-opacity="0"/></radialGradient></defs>
+<rect x="2" y="2" width="756" height="296" rx="24" fill="url(#bg)" stroke="#26364A" stroke-width="2"/><rect x="2" y="2" width="756" height="296" rx="24" fill="url(#glow)"/>
+<rect x="34" y="38" width="4" height="210" rx="2" fill="netflix.svg"/>
+<text x="62" y="61" fill="netflix.svg" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">RESPONSIVE STREAMING INTERFACE</text>
+<text x="60" y="111" fill="#F8FAFC" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700">NETFLIX CLONE</text>
+<text x="62" y="151" fill="#CBD5E1" font-family="Segoe UI,Arial,sans-serif" font-size="17">A data-driven Netflix-inspired homepage focused on</text>
+<text x="62" y="178" fill="#CBD5E1" font-family="Segoe UI,Arial,sans-serif" font-size="17">responsive layouts and recreating a familiar UI.</text>
+<rect x="60" y="211" width="auto" height="31" rx="15" fill="#142438" stroke="#26364A"/>
+<text x="75" y="232" fill="#94A3B8" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing=".6">RESPONSIVE UI  ·  FRONT-END PRACTICE</text>
+<text x="62" y="274" fill="#64748B" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1">SELECTED WORK</text>
+</svg>
