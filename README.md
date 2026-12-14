@@ -51,18 +51,13 @@ My work includes a multi-user AI assistant, a Python voice assistant, a responsi
 
 ## Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 <a href="https://my-ai-cdba.onrender.com/">
   <img src="./assets/projects/skai.svg" alt="S.K.A.I. — multi-user personal AI assistant with model routing, authentication, live search, admin tools, and image generation." width="100%" />
 </a>
 
 [Open live app](https://my-ai-cdba.onrender.com/) · [Portfolio details](https://surendra-bhamu.vercel.app/#project)
 
-</td>
-<td width="50%" valign="top">
+<br />
 
 <a href="https://github.com/surendra352/jarvis">
   <img src="./assets/projects/jarvis.svg" alt="Jarvis — Python voice assistant with wake-word listening, voice commands, news, speech output, and Gemini responses." width="100%" />
@@ -70,10 +65,7 @@ My work includes a multi-user AI assistant, a Python voice assistant, a responsi
 
 [View repository](https://github.com/surendra352/jarvis)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br />
 
 <a href="https://github.com/surendra352/Netflix-Clone">
   <img src="./assets/projects/netflix.svg" alt="Netflix Clone — responsive, data-driven streaming interface built as a front-end practice project." width="100%" />
@@ -81,18 +73,13 @@ My work includes a multi-user AI assistant, a Python voice assistant, a responsi
 
 [View repository](https://github.com/surendra352/Netflix-Clone)
 
-</td>
-<td width="50%" valign="top">
+<br />
 
 <a href="https://rainbowhotel.online/">
   <img src="./assets/projects/rainbow-hotel.svg" alt="Rainbow Hotel and Restaurant — freelance client website for hotel information, booking-related features, deployment, SEO, and maintenance." width="100%" />
 </a>
 
 [Visit live website](https://rainbowhotel.online/)
-
-</td>
-</tr>
-</table>
 
 ## GitHub activity
 
